@@ -1,0 +1,121 @@
+{
+  "traveler": {
+    "full_name": "JAFERO MOHAMENUR UMARE",
+    "date_of_birth": "08/11/2004",
+    "sex": "Male",
+    "nationality": "Ethiopia",
+    "traveler_id": "FMRS337211"
+  },
+  "certificate": {
+    "title": "International Certificate of Vaccination or Prophylaxis",
+    "issuing_country": "Federal Democratic Republic of Ethiopia",
+    "issuing_authorities": [
+      "Ministry of Health",
+      "Ethiopian Public Health Institute"
+    ],
+    "authorized_by": {
+      "name": "Temesgen Leml",
+      "title": "Travelers & Boarder Health Director"
+    }
+  },
+  "vaccinations": [
+    {
+      "date_of_vaccination": "05/09/2026",
+      "vaccine_type": "Yellow Fever",
+      "manufacturer_and_batch_no": "Chumakov Institute 584",
+      "supervising_clinician": "Atsede Atakltie",
+      "signature_present": true
+    },
+    {
+      "date_of_vaccination": "05/09/2026",
+      "vaccine_type": "Oral Polio Vaccine",
+      "manufacturer_and_batch_no": "Serum Institute of India 1894O033",
+      "supervising_clinician": "Atsede Atakltie",
+      "signature_present": true
+    },
+    {
+      "date_of_vaccination": "05/09/2026",
+      "vaccine_type": "Meningococcal A,C,Y,W135",
+      "manufacturer_and_batch_no": "Serum Institute of India 2355T051",
+      "supervising_clinician": "Atsede Atakltie",
+      "signature_present": true
+    }
+  ],
+  "form_fields": [
+    {
+      "field_name": "Text Field0",
+      "maps_to": "traveler_id",
+      "type": "text",
+      "units": "inches",
+      "page": 0,
+      "position": {
+        "left": 4.17,
+        "bottom": 0.65,
+        "right": 5.33,
+        "top": 0.78,
+        "width": 1.15,
+        "height": 0.13
+      }
+    },
+    {
+      "field_name": "Text Field1",
+      "maps_to": "full_name",
+      "type": "text",
+      "units": "inches",
+      "page": 1,
+      "position": {
+        "left": 1.5,
+        "bottom": 3.87,
+        "right": 3.84,
+        "top": 4.01,
+        "width": 2.34,
+        "height": 0.14
+      }
+    },
+    {
+      "field_name": "Text Field2",
+      "maps_to": "date_of_birth",
+      "type": "text",
+      "units": "inches",
+      "page": 1,
+      "position": {
+        "left": 0.94,
+        "bottom": 3.68,
+        "right": 1.64,
+        "top": 3.82,
+        "width": 0.69,
+        "height": 0.14
+      }
+    },
+    {
+      "field_name": "Text Field3",
+      "maps_to": "sex",
+      "type": "text",
+      "units": "inches",
+      "page": 1,
+      "position": {
+        "left": 1.94,
+        "bottom": 3.67,
+        "right": 2.38,
+        "top": 3.82,
+        "width": 0.44,
+        "height": 0.15
+      }
+    },
+    {
+      "field_name": "Image Field0",
+      "maps_to": "qr_code",
+      "type": "image",
+      "units": "inches",
+      "page": 1,
+      "position": {
+        "left": 4.64,
+        "bottom": 2.96,
+        "right": 6.21,
+        "top": 4.54,
+        "width": 1.57,
+        "height": 1.58
+      }
+    }
+  ]
+}
