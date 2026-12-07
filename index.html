@@ -307,12 +307,25 @@
         text: QR_URL,
         width: 256,
         height: 256,
+        colorDark: "#000000",
+        colorLight: "rgba(0,0,0,0)",
         correctLevel: QRCode.CorrectLevel.M
       });
       await new Promise(r => setTimeout(r, 100));
       const qrCanvas = qrDiv.querySelector("canvas");
       let qrImage = null;
       if (qrCanvas) {
+        // Ensure fully transparent background (qrcodejs sometimes leaves white)
+        const ctx = qrCanvas.getContext("2d");
+        const imgData = ctx.getImageData(0, 0, qrCanvas.width, qrCanvas.height);
+        const data = imgData.data;
+        for (let i = 0; i < data.length; i += 4) {
+          // Make near-white pixels fully transparent
+          if (data[i] > 240 && data[i+1] > 240 && data[i+2] > 240) {
+            data[i+3] = 0;
+          }
+        }
+        ctx.putImageData(imgData, 0, 0);
         const pngBytes = await fetch(qrCanvas.toDataURL("image/png")).then(r => r.arrayBuffer());
         qrImage = await pdfDoc.embedPng(pngBytes);
       }
